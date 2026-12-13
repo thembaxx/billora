@@ -57,9 +57,9 @@
     "vite-plugin-pwa": "^2.0.0"
   },
   "overrides": {
+    "minimatch@10": "^11.0.13",
     "workbox-build": {
       "glob": "^14.0.9"
-    },
-    "minimatch@10": "^11.0.13"
+    }
   }
 }
